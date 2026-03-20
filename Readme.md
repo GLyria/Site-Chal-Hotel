@@ -83,6 +83,8 @@ Praticar conceitos fundamentais de desenvolvimento web:
 
 ## 🎨 Tecnologias utilizadas
 
+<img width="646" height="354" alt="Image" src="https://github.com/user-attachments/assets/ce97013d-fd65-485c-b04a-83ed9ed2d47e" />
+
 - HTML5
 - CSS3
 

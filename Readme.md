@@ -1,3 +1,10 @@
+<div align="center">
+  
+  <img src="https://github.com/user-attachments/assets/420d8d22-b346-45dc-a540-1df03f103b6e" height="100" width="100"> 
+  <img src="https://github.com/user-attachments/assets/7f7aee3b-10d5-42ee-8c52-3df32472120a" height="100" width="100"> 
+ 
+</div>
+
 # 🏨 Chalé Hotel
 
 Projeto de site institucional estático desenvolvido com **HTML5 e CSS3**, simulando a interface de um hotel fictício.
